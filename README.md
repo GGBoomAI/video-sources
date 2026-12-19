@@ -1,22 +1,86 @@
 # TVBox 可用源
 
-本仓库保存一个可直接导入 TVBox 的单仓配置：`tvbox.json`。下面的清单记录通过校验的接口源和直播源，原始收集文件保留在 Git 历史中。
+仓库提供两份配置：日常使用的精简多仓 `tvbox-lite.json`，和早先合并的完整单文件 `tvbox.json`。
 
 - 校验日期：2026-12-19
-- TVBox 配置地址：`https://raw.githubusercontent.com/GGBoomAI/video-sources/main/tvbox.json`
-- Gitee 仓库作为源清单备份；Gitee Raw 当前返回 HTTP 451，在线配置请使用上面的 GitHub 地址
-- 合并结果：161 条点播站点，109 条解析，64 组直播源
-- 通过校验的接口：94 个单仓，11 个多仓索引
-- `tvbox.json` 保留直连点播接口，并筛选电影、剧集、动漫、综艺等常用分类的爬虫线路；已移除可能导致公开托管拦截的嗅探规则
-- 校验范围：配置下载与解析、`type 0/1` 接口请求、`type 3` 依赖可达、直播清单可解析
+- 多仓配置（主推）：`https://raw.githubusercontent.com/GGBoomAI/video-sources/main/tvbox-lite.json`
+- 常用单仓（多仓第一项，原版 TVBox 可直接填）：`https://raw.githubusercontent.com/GGBoomAI/video-sources/main/tvbox-common.json`
+- 完整版单仓（备用）：`https://raw.githubusercontent.com/GGBoomAI/video-sources/main/tvbox.json`
+- Gitee 仓库作为源清单备份；Gitee Raw 当前返回 HTTP 451，在线配置使用上面的 GitHub 地址
 
 ## 使用
 
-1. 打开 TVBox 的配置设置，填入上面的 GitHub 配置地址。
-2. 保存并重新加载配置。
-3. 也可以下载 `tvbox.json` 后通过本地文件导入。
+1. 影视仓、宝盒等支持多仓的客户端：导入 `tvbox-lite.json`，从仓库列表里选一个加载。
+2. 原版 TVBox 只认单仓：填 `tvbox-common.json`，或从多仓列表里取任意一个单仓地址。
+3. 也可以下载 JSON 文件后本地导入。
 
-## 单仓接口
+## 精简多仓（主推）
+
+`tvbox-lite.json` 共 18 项。第一项是本仓库的 `tvbox-common.json`，其余 17 项取自 [youhunwl/TVAPP](https://github.com/youhunwl/TVAPP) 的单仓清单，筛掉了打不开、已加密或依赖失效的地址。
+
+| 名称 | 站点 | 地址 |
+| --- | ---: | --- |
+| ⭐ 常用：4K 网盘 + 直播 | 3 | `tvbox-common.json` |
+| 👑 哈基米 | 161 | `https://17264.kstore.space/%E5%93%88%E5%9F%BA%E7%B1%B3.png` |
+| ☁️ 高天流云 | 298 | `https://raw.githubusercontent.com/gaotianliuyun/gao/master/js.json` |
+| 🎁 分享 | 173 | `https://raw.githubusercontent.com/maoystv/6/main/000.json` |
+| 🐟 摸鱼儿 | 101 | `http://xn--ihqu10cn4c.xn--v4q818bf34b.top` |
+| 🐣 王小二放牛娃 | 97 | `https://9280.kstore.vip/newwex.json` |
+| 🐱 肥猫 | 43 | `https://xn--z7x900a.net/` |
+| 📦 小盒子 | 54 | `http://xhztv.top/xhz/` |
+| 🥬 菜妮丝 | 37 | `https://tv.xn--yhqu5zs87a.top` |
+| 🌸 动漫城 | 27 | `https://www.yingm.cc/dm/dm.json` |
+| 💎 宝盒VIP | 144 | `https://raw.githubusercontent.com/guot55/YGBH/main/vip2.json` |
+| 🌿 香雅情 | 48 | `https://raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQTVBox.json` |
+| 🤍 真心 | 43 | `https://www.252035.xyz/z/FongMi.json` |
+| 🌅 东篱线路 | 93 | `https://raw.githubusercontent.com/chitue/dongliTV/main/api.json` |
+| 🚀 L佬线路 | 45 | `https://android.lushunming.qzz.io/json/index.json` |
+| 🐺 嗷呜线路 | 88 | `https://9763.kstore.vip/aowu.json` |
+| 🍚 饭太硬（游魂镜像） | 49 | `https://www.iyouhun.com/tv/fty` |
+| 🌬 南风（镜像） | 78 | `https://play.iptv365.org/%E5%8D%97%E9%A3%8E/api.json` |
+
+### 自建单仓 tvbox-common.json
+
+`sites` 放三条 4K/网盘爬虫线路：
+
+- `👽玩偶哥哥┃4K弹幕`：`csp_WoGGGuard`，JAR 来自 meitudata 图床
+- `🪵┆木偶┆4K`：`csp_FishCloud`，JAR 来自 qiniu.gongxueyun.com
+- `💓多多┃4K💓`：`csp_AiNewDuoDuoGuard`，JAR 来自 oss4liview.moji.com
+
+`parses` 留 4 条：虾米、m3u8(720)、咸鱼、夜幕嗅探。
+
+`lives` 留 10 组 TVAPP 推荐直播源，剔除需翻墙的海外源、Python 爬虫源和纯 IPv6 源：
+
+| 直播源 | 频道数 |
+| --- | ---: |
+| 游魂直播 | 7594 |
+| Guovin IPTV 默认 | 1616 |
+| myIPTV IPv4 | 1243 |
+| 虎牙一起看 | 1009 |
+| 斗鱼一起看 | 921 |
+| 哔哩哔哩直播 | 848 |
+| YY 轮播 | 525 |
+| Guovin IPTV IPv4 | 473 |
+| 直播电视 IPV4 | 414 |
+| FreeTV | 140 |
+
+### 实测结果（2026-12-19）
+
+- 多仓 18 项：18/18 下载并解析成功。个别域名经本机代理偶发超时，重试后通过。
+- 17 个外部单仓的顶层 spider JAR：17/17 下载可达。
+- 7 个带直连线路的单仓共 34 个去重接口：33 个返回片单；抽查播放地址，13 个取到可播的 m3u8。
+- 三条 4K/网盘线：JAR 均返回 HTTP 200，MD5 与配置一致，`classes.dex` 含对应爬虫类名。片源由第三方网盘站提供，实际可播情况以客户端为准。
+- 直播：10/10 清单下载成功并解析出频道，抽查 20 条流有 18 条可达。
+- 解析：4/4 返回 HTTP 200。
+- 复验：`node scripts/verify.mjs` 会重新检查上述多仓条目、JAR、解析和直播。
+
+## 完整版 tvbox.json（备用）
+
+`tvbox.json` 由早先的合并流程生成：把 94 个单仓和 11 个多仓索引展开拼在一起，得到 161 条点播站点、109 条解析、64 组直播源。合并只按名称和键去重，同一接口换参数写法或改名后仍会重复保留，例如量子、非凡各 5 条，极速、索尼、暴风各 4 条。这个文件保持原样，仅作备用。
+
+以下清单对应完整版 `tvbox.json`。
+
+### 单仓接口
 
 | 名称 | 站点数 | 地址 |
 | --- | ---: | --- |
@@ -115,7 +179,7 @@
 | 游魂多仓（备） / 🌹游魂备5仓库🌹 / 🚀游魂┃潇洒线路 | 111 | `https://www.iyouhun.com/tv/xs` |
 | 游魂多仓（备） / 🌹游魂备5仓库🌹 / 🚀游魂┃香雅情线路 | 48 | `https://www.iyouhun.com/tv/xyq` |
 
-## 多仓索引
+### 多仓索引
 
 | 名称 | 入口数 | 地址 |
 | --- | ---: | --- |
@@ -131,7 +195,7 @@
 | 本地多仓 合集1.json / 🌹奇奇仓库🌹 | 14 | `https://z.qiqiv.cn/123.txt` |
 | 游魂多仓（备） / 🌹游魂备5仓库🌹 | 17 | `https://www.iyouhun.com/tv/dcby.json` |
 
-## 直播源
+### 直播源
 
 | 名称 | 格式 | 地址 |
 | --- | --- | --- |
@@ -200,7 +264,7 @@
 | Supprise | txt | `http://gh-proxy.org/raw.githubusercontent.com/Supprise0901/TVBox_live/main/live.txt` |
 | 马来西亚频道 | m3u | `https://epg.pw/test_channels_malaysia.m3u` |
 
-## 校验说明
+### 校验说明（完整版）
 
 - 配置文件必须能下载，并能解析出 TVBox 的 `sites`、`urls`、`storeHouse` 或 `lives` 结构。
 - `type 0/1` 站点请求接口后，返回内容必须包含有效 XML 或 JSON 列表。
