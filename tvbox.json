@@ -106,47 +106,6 @@
       ]
     },
     {
-      "key": "虎牙资源",
-      "name": "烂大街",
-      "type": 1,
-      "api": "https://www.huyaapi.com/api.php/provide/vod/",
-      "searchable": 1,
-      "quickSearch": 1,
-      "categories": [
-        "内地剧",
-        "动作片",
-        "喜剧片",
-        "爱情片",
-        "科幻片",
-        "恐怖片",
-        "剧情片",
-        "战争片",
-        "香港剧",
-        "韩国剧",
-        "欧美剧",
-        "台湾剧",
-        "日本剧",
-        "海外剧",
-        "泰国剧",
-        "大陆综艺",
-        "港台综艺",
-        "日韩综艺",
-        "欧美综艺",
-        "国产动漫",
-        "日韩动漫",
-        "欧美动漫",
-        "港台动漫",
-        "海外动漫",
-        "古装片",
-        "犯罪片",
-        "惊悚片",
-        "冒险片",
-        "悬疑片",
-        "其他剧",
-        "邵氏电影"
-      ]
-    },
-    {
       "key": "百度",
       "name": "烂大街！",
       "type": 1,
@@ -493,14 +452,6 @@
       "type": 1,
       "api": "https://suoniapi.com/api.php/provide/vod/from/snm3u8/",
       "searchable": 0,
-      "quickSearch": 1
-    },
-    {
-      "key": "虎牙",
-      "name": "🌼虎牙┃采集🌼",
-      "type": 1,
-      "api": "https://www.huyaapi.com/api.php/provide/vod/from/hym3u8",
-      "searchable": 1,
       "quickSearch": 1
     },
     {
@@ -4599,49 +4550,9 @@
   ],
   "lives": [
     {
-      "name": "BigBigGrandG源，有部分IPv6",
-      "type": 0,
-      "url": "https://raw.githubusercontent.com/BigBigGrandG/IPTV-URL/release/Gather.m3u"
-    },
-    {
       "name": "M3U 格式直播源（已带台标和EPG）",
       "type": 0,
       "url": "https://live.zbds.top/tv/iptv4.m3u"
-    },
-    {
-      "name": "M3U 格式直播源（已带台标和EPG） 2",
-      "type": 0,
-      "url": "https://live.zbds.top/tv/iptv6.m3u"
-    },
-    {
-      "name": "Kimentanm源，有部分IPv6",
-      "type": 0,
-      "url": "https://raw.githubusercontent.com/Kimentanm/aptv/master/m3u/iptv.m3u"
-    },
-    {
-      "name": "YanG集合源，有部分IPv6",
-      "type": 0,
-      "url": "https://raw.githubusercontent.com/YanG-1989/m3u/main/Gather.m3u"
-    },
-    {
-      "name": "范明明直播源国内镜像加速地址",
-      "type": 0,
-      "url": "https://live.fanmingming.cn/tv/m3u/ipv6.m3u"
-    },
-    {
-      "name": "自动扫描直播源 IPTV6",
-      "type": 0,
-      "url": "https://live.zbds.top/tv/iptv6.txt"
-    },
-    {
-      "name": "JackTV直播{翻}",
-      "type": 0,
-      "url": "https://php.946985.filegear-sg.me/jackTV.m3u"
-    },
-    {
-      "name": "YueChan 直播源",
-      "type": 0,
-      "url": "https://raw.githubusercontent.com/YueChan/Live/main/IPTV.m3u"
     },
     {
       "name": "myIPTV IPv4",
@@ -4649,79 +4560,9 @@
       "url": "https://raw.githubusercontent.com/suxuang/myIPTV/refs/heads/main/ipv4.m3u"
     },
     {
-      "name": "myIPTV IPv6",
-      "type": 0,
-      "url": "https://raw.githubusercontent.com/suxuang/myIPTV/refs/heads/main/ipv6.m3u"
-    },
-    {
-      "name": "世界各地免费电视频道",
-      "type": 0,
-      "url": "https://raw.githubusercontent.com/Free-TV/IPTV/master/playlist.m3u8"
-    },
-    {
-      "name": "BurningC4",
-      "type": 0,
-      "url": "https://raw.githubusercontent.com/BurningC4/Chinese-IPTV/master/TV-IPV4.m3u"
-    },
-    {
       "name": "IPTV IPv4",
       "type": 0,
       "url": "https://raw.githubusercontent.com/Guovin/iptv-api/gd/output/ipv4/result.m3u"
-    },
-    {
-      "name": "IPTV IPv6",
-      "type": 0,
-      "url": "https://raw.githubusercontent.com/Guovin/iptv-api/gd/output/ipv6/result.m3u"
-    },
-    {
-      "name": "live.ipv6",
-      "type": 0,
-      "url": "https://fanmingming.com/txt?url=https://live.fanmingming.com/tv/m3u/ipv6.m3u",
-      "epg": "http://epg.112114.xyz/?ch={name}&date={date}",
-      "logo": "https://epg.112114.xyz/logo/{name}.png",
-      "ua": "okhttp/3.15",
-      "playerType": 1
-    },
-    {
-      "name": "Kimentanm · ztha.top",
-      "type": 0,
-      "url": "https://ztha.top/TVBox/lib/iptv.m3u",
-      "playerType": 2
-    },
-    {
-      "name": "Yoursmile",
-      "type": 0,
-      "url": "https://gh-proxy.org/https://raw.githubusercontent.com/yoursmile66/TVBox/main/live.txt",
-      "epg": "http://epg.51zmt.top:8000/api/diyp/?ch={name}&date={date}",
-      "logo": "https://epg.112114.xyz/logo/{name}.png",
-      "ua": "okhttp/3.15"
-    },
-    {
-      "name": "海外TV直播{翻}",
-      "type": 0,
-      "url": "https://iptv-org.github.io/iptv/index.m3u"
-    },
-    {
-      "name": "Kimentanm · 王小二放牛娃接口",
-      "type": 0,
-      "url": "https://down.nigx.cn/raw.githubusercontent.com/Kimentanm/aptv/master/m3u/iptv.m3u",
-      "playerType": 2
-    },
-    {
-      "name": "Gather「果」",
-      "type": 3,
-      "url": "https://down.nigx.cn/raw.githubusercontent.com/Kimentanm/aptv/master/m3u/iptv.m3u",
-      "jar": "https://img2.gelonghui.com/library/e8e98-1943892b-5e65-47df-a8e0-5e11db6adde1.png;md5;e8e98bebfbddd850cf4e8cff101c3e58‎",
-      "epg": "https://material.1989.click/epg.xml.gz",
-      "ua": "okhttp/3.8.1",
-      "playerType": 2,
-      "timeout": 10
-    },
-    {
-      "name": "Kimentanm · 饭太硬接口",
-      "type": 0,
-      "url": "https://ghproxy.net/https://raw.githubusercontent.com/Kimentanm/aptv/master/m3u/iptv.m3u",
-      "playerType": 2
     },
     {
       "name": "IPTV 默认源",
@@ -4734,68 +4575,9 @@
       "url": "https://live.zbds.top/tv/iptv4.txt"
     },
     {
-      "name": "Supprise",
-      "type": 0,
-      "url": "http://gh-proxy.org/raw.githubusercontent.com/Supprise0901/TVBox_live/main/live.txt",
-      "playerType": 2
-    },
-    {
-      "name": "suxuang",
-      "type": 0,
-      "url": "https://gh-proxy.org/https://raw.githubusercontent.com/suxuang/myIPTV/main/ipv4.m3u",
-      "epg": "https://epg.112114.xyz/?ch={name}&date={date}",
-      "logo": "https://epg.112114.xyz/logo/{name}.png"
-    },
-    {
-      "name": "💕分享者直播4",
-      "type": 0,
-      "url": "https://gh-proxy.org/https://raw.githubusercontent.com/cluntop/cluntop.github.io/main/lib/iptv.m3u",
-      "epg": "http://epg.112114.xyz/?ch={name}&date={date}",
-      "logo": "https://epg.112114.xyz/logo/{name}.png",
-      "ua": "okhttp/3.15",
-      "playerType": 2
-    },
-    {
-      "name": "💝分享者央视频",
-      "type": 3,
-      "url": "https://gh-proxy.org/https://raw.githubusercontent.com/cluntop/cluntop.github.io/main/py/yangshipin.py",
-      "api": "https://gh-proxy.org/https://raw.githubusercontent.com/cluntop/cluntop.github.io/main/py/yangshipin.py",
-      "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/maoystv/6/main/分享者0.zip;md5;3c35d19ada4925c45c0c0ea0b1fda9a7",
-      "ext": {}
-    },
-    {
-      "name": "💝分享者直播2",
-      "type": 0,
-      "url": "http://45.192.97.170:5211/801210",
-      "playerType": 2,
-      "timeout": 10
-    },
-    {
-      "name": "💝分享者直播3",
-      "type": 0,
-      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/EasyXC/EasyTVbox/main/api/tv.png",
-      "playerType": 2,
-      "timeout": 10
-    },
-    {
-      "name": "哔哩哔哩直播源",
-      "type": 0,
-      "url": "https://sub.ottiptv.cc/bililive.m3u"
-    },
-    {
       "name": "FreeTV",
       "type": 0,
       "url": "https://freetv.us.ci/live.m3u"
-    },
-    {
-      "name": "中国台湾频道",
-      "type": 0,
-      "url": "https://epg.pw/test_channels_taiwan.m3u"
-    },
-    {
-      "name": "中国台湾频道 2",
-      "type": 0,
-      "url": "https://iptv-org.github.io/iptv/countries/tw.m3u"
     },
     {
       "name": "中国大陆频道",
@@ -4803,163 +4585,15 @@
       "url": "https://epg.pw/test_channels.m3u"
     },
     {
-      "name": "中国澳门频道",
-      "type": 0,
-      "url": "https://epg.pw/test_channels_macau.m3u"
-    },
-    {
-      "name": "中国香港频道",
-      "type": 0,
-      "url": "https://epg.pw/test_channels_hong_kong.m3u"
-    },
-    {
-      "name": "💖分享者直播",
-      "type": 0,
-      "url": "https://gh-proxy.org/https://raw.githubusercontent.com/maoystv/6/main/TV/live20220813.txt"
-    },
-    {
-      "name": "范明明直播源",
-      "type": 0,
-      "url": "https://raw.githubusercontent.com/fanmingming/live/main/tv/m3u/ipv6.m3u"
-    },
-    {
-      "name": "马来西亚频道",
-      "type": 0,
-      "url": "https://epg.pw/test_channels_malaysia.m3u"
-    },
-    {
-      "name": "斗鱼一起看 · ztha.top",
-      "type": 0,
-      "url": "https://ztha.top/TVBox/lib/douyuyqk.m3u",
-      "ua": "okHttp/Mod-1.5.0.0",
-      "playerType": 2,
-      "timeout": 10
-    },
-    {
-      "name": "虎牙一起看 · ztha.top",
-      "type": 0,
-      "url": "https://ztha.top/TVBox/lib/huyayqk.m3u",
-      "ua": "okHttp/Mod-1.5.0.0",
-      "playerType": 2,
-      "timeout": 10
-    },
-    {
-      "name": "EPG直播",
-      "type": 0,
-      "url": "http://gh-proxy.org/https://raw.githubusercontent.com/Wirili/IPTV/main/live.txt",
-      "epg": "https://epg.112114.xyz/?ch={name}&date={date}",
-      "logo": "https://epg.112114.xyz/logo/{name}.png"
-    },
-    {
-      "name": "经典电视剧",
-      "type": 0,
-      "url": "https://wp.kayyw.com/f/XOpgIZ/%E7%BB%8F%E5%85%B8%E7%94%B5%E8%A7%86%E5%89%A7.txt",
-      "timeout": 10
-    },
-    {
-      "name": "斗鱼一起看",
-      "type": 0,
-      "url": "https://sub.ottiptv.cc/douyuyqk.m3u"
-    },
-    {
-      "name": "新加坡频道",
-      "type": 0,
-      "url": "https://epg.pw/test_channels_singapore.m3u"
-    },
-    {
-      "name": "卡卡西线路",
-      "type": 0,
-      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/ipv4.txt",
-      "epg": "http://epg.112114.eu.org/?ch={name}&date={date}"
-    },
-    {
       "name": "游魂直播源",
       "type": 0,
       "url": "https://www.iyouhun.com/tv/zb"
-    },
-    {
-      "name": "虎牙一起看",
-      "type": 0,
-      "url": "https://sub.ottiptv.cc/huyayqk.m3u"
-    },
-    {
-      "name": "live · 550.3vcn.work",
-      "type": 0,
-      "url": "http://550.3vcn.work/jytv.json",
-      "epg": "http://epg.112114.xyz/?ch={name}&date={date}",
-      "logo": "https://epg.112114.xyz/logo/{name}.png",
-      "ua": "okhttp/3.15",
-      "playerType": 1
-    },
-    {
-      "name": "YY轮播",
-      "type": 0,
-      "url": "https://sub.ottiptv.cc/yylunbo.m3u"
-    },
-    {
-      "name": "live · raw.bgithub.xyz",
-      "type": 0,
-      "url": "https://raw.bgithub.xyz/hanhan8127/TVBox/main/live.txt",
-      "epg": "http://epg.112114.xyz/?ch={name}&date={date}",
-      "logo": "https://live.fanmingming.com/tv/{name}.png",
-      "playerType": 2
-    },
-    {
-      "name": "YY轮播 · ztha.top",
-      "type": 0,
-      "url": "https://ztha.top/TVBox/lib/yylunbo.m3u",
-      "ua": "okHttp/Mod-1.5.0.0",
-      "playerType": 2,
-      "timeout": 10
     },
     {
       "name": "挺好直播 · ztha.top",
       "type": 0,
       "url": "https://ztha.top/TVBox/tv/thtv.txt",
       "playerType": 2
-    },
-    {
-      "name": "YanG",
-      "type": 0,
-      "url": "https://gh-proxy.org/https://raw.githubusercontent.com/YanG-1989/m3u/main/Gather.m3u",
-      "epg": "https://epg.112114.xyz/?ch={name}&date={date}",
-      "logo": "https://epg.112114.xyz/logo/{name}.png"
-    },
-    {
-      "name": "综合直播 · 东篱线路",
-      "type": 0,
-      "url": "https://ds65.tv1288.xyz",
-      "ua": "bingcha/1.1 (mianfeifenxiang)",
-      "playerType": 2
-    },
-    {
-      "name": "yuan",
-      "type": 0,
-      "url": "http://wangziduoqing.com/yuan/zb.txt",
-      "timeout": 10
-    },
-    {
-      "name": "应该能看",
-      "type": 0,
-      "url": "https://gh-proxy.org/raw.githubusercontent.com/vinkerq/iptv-api/refs/heads/master/iptv.txt",
-      "timeout": 10
-    },
-    {
-      "name": "咖啡体育",
-      "type": 3,
-      "url": "csp_KafLiveAmns",
-      "api": "csp_KafLiveAmns",
-      "jar": "https://nos.netease.com/vcloud-statistic/nrtc/e9f0b09b-f21d-4da7-935d-5c23f864a50b.png;md5;3d645ecf0e8b21abf01c40f4f70d9df3",
-      "playerType": 2
-    },
-    {
-      "name": "live · 小盒子单仓",
-      "type": 0,
-      "url": "http://xhztv.top/xhz/live.txt",
-      "epg": "http://diyp.112114.xyz/?ch={name}&date={date}",
-      "logo": "https://epg.112114.xyz/logo/{name}.png",
-      "ua": "okhttp/3.15",
-      "playerType": 1
     },
     {
       "name": "挺好直播 · 挺好.json",
@@ -4971,22 +4605,9 @@
       "timeout": 10
     },
     {
-      "name": "综合直播 · 王小二放牛娃接口",
-      "type": 0,
-      "url": "http://193.123.86.190:14888/TV/iptv.php",
-      "ua": "bingcha/1.1 (mianfeifenxiang)",
-      "playerType": 2
-    },
-    {
       "name": "茶客源",
       "type": 0,
       "url": "https://raw.githubusercontent.com/vamoschuck/TV/main/M3U"
-    },
-    {
-      "name": "MV",
-      "type": 0,
-      "url": "https://ztha.top/TVBox/tv/MV.txt",
-      "playerType": 2
     }
   ],
   "flags": [

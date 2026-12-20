@@ -1,0 +1,169 @@
+{
+  "version": 1,
+  "updated": "2026-12-20T01:12:11Z",
+  "live": [
+    {
+      "name": "直播电视 IPV4",
+      "url": "https://live.zbds.top/tv/iptv4.txt",
+      "type": "live",
+      "status": "active",
+      "source": "tvbox-common.json"
+    },
+    {
+      "name": "Guovin IPTV 默认",
+      "url": "https://raw.githubusercontent.com/Guovin/iptv-api/gd/output/result.m3u",
+      "type": "live",
+      "status": "active",
+      "source": "tvbox-common.json"
+    },
+    {
+      "name": "Guovin IPTV IPv4",
+      "url": "https://raw.githubusercontent.com/Guovin/iptv-api/gd/output/ipv4/result.m3u",
+      "type": "live",
+      "status": "active",
+      "source": "tvbox-common.json"
+    },
+    {
+      "name": "myIPTV IPv4",
+      "url": "https://raw.githubusercontent.com/suxuang/myIPTV/refs/heads/main/ipv4.m3u",
+      "type": "live",
+      "status": "active",
+      "source": "tvbox-common.json"
+    },
+    {
+      "name": "FreeTV",
+      "url": "https://freetv.us.ci/live.m3u",
+      "type": "live",
+      "status": "active",
+      "source": "tvbox-common.json"
+    }
+  ],
+  "repositories": [
+    {
+      "name": "⭐ 常用：4K 网盘 + 直播",
+      "url": "https://raw.githubusercontent.com/GGBoomAI/video-sources/main/tvbox-common.json",
+      "type": "tvbox-repository",
+      "status": "active",
+      "source": "tvbox-lite.json"
+    },
+    {
+      "name": "👑 哈基米",
+      "url": "https://17264.kstore.space/%E5%93%88%E5%9F%BA%E7%B1%B3.png",
+      "type": "tvbox-repository",
+      "status": "active",
+      "source": "tvbox-lite.json"
+    },
+    {
+      "name": "☁️ 高天流云",
+      "url": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/js.json",
+      "type": "tvbox-repository",
+      "status": "active",
+      "source": "tvbox-lite.json"
+    },
+    {
+      "name": "🎁 分享",
+      "url": "https://raw.githubusercontent.com/maoystv/6/main/000.json",
+      "type": "tvbox-repository",
+      "status": "active",
+      "source": "tvbox-lite.json"
+    },
+    {
+      "name": "🐟 摸鱼儿",
+      "url": "http://xn--ihqu10cn4c.xn--v4q818bf34b.top",
+      "type": "tvbox-repository",
+      "status": "active",
+      "source": "tvbox-lite.json"
+    },
+    {
+      "name": "🐣 王小二放牛娃",
+      "url": "https://9280.kstore.vip/newwex.json",
+      "type": "tvbox-repository",
+      "status": "active",
+      "source": "tvbox-lite.json"
+    },
+    {
+      "name": "🐱 肥猫",
+      "url": "https://xn--z7x900a.net/",
+      "type": "tvbox-repository",
+      "status": "active",
+      "source": "tvbox-lite.json"
+    },
+    {
+      "name": "📦 小盒子",
+      "url": "http://xhztv.top/xhz/",
+      "type": "tvbox-repository",
+      "status": "active",
+      "source": "tvbox-lite.json"
+    },
+    {
+      "name": "🥬 菜妮丝",
+      "url": "https://tv.xn--yhqu5zs87a.top",
+      "type": "tvbox-repository",
+      "status": "active",
+      "source": "tvbox-lite.json"
+    },
+    {
+      "name": "🌸 动漫城",
+      "url": "https://www.yingm.cc/dm/dm.json",
+      "type": "tvbox-repository",
+      "status": "active",
+      "source": "tvbox-lite.json"
+    },
+    {
+      "name": "💎 宝盒VIP",
+      "url": "https://raw.githubusercontent.com/guot55/YGBH/main/vip2.json",
+      "type": "tvbox-repository",
+      "status": "active",
+      "source": "tvbox-lite.json"
+    },
+    {
+      "name": "🌿 香雅情",
+      "url": "https://raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQTVBox.json",
+      "type": "tvbox-repository",
+      "status": "active",
+      "source": "tvbox-lite.json"
+    },
+    {
+      "name": "🤍 真心",
+      "url": "https://www.252035.xyz/z/FongMi.json",
+      "type": "tvbox-repository",
+      "status": "active",
+      "source": "tvbox-lite.json"
+    },
+    {
+      "name": "🌅 东篱线路",
+      "url": "https://raw.githubusercontent.com/chitue/dongliTV/main/api.json",
+      "type": "tvbox-repository",
+      "status": "active",
+      "source": "tvbox-lite.json"
+    },
+    {
+      "name": "🚀 L佬线路",
+      "url": "https://android.lushunming.qzz.io/json/index.json",
+      "type": "tvbox-repository",
+      "status": "active",
+      "source": "tvbox-lite.json"
+    },
+    {
+      "name": "🐺 嗷呜线路",
+      "url": "https://9763.kstore.vip/aowu.json",
+      "type": "tvbox-repository",
+      "status": "active",
+      "source": "tvbox-lite.json"
+    },
+    {
+      "name": "🍚 饭太硬（游魂镜像）",
+      "url": "https://www.iyouhun.com/tv/fty",
+      "type": "tvbox-repository",
+      "status": "active",
+      "source": "tvbox-lite.json"
+    },
+    {
+      "name": "🌬 南风（镜像）",
+      "url": "https://play.iptv365.org/%E5%8D%97%E9%A3%8E/api.json",
+      "type": "tvbox-repository",
+      "status": "active",
+      "source": "tvbox-lite.json"
+    }
+  ]
+}
