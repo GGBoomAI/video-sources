@@ -1713,8 +1713,8 @@
       "name": "💰️富瑞影视",
       "type": 3,
       "api": "csp_XBPQ",
-      "jar": "https://raw.githubusercontent.com/guot55/YGBH/main/jar/vip.jar",
-      "ext": "https://raw.githubusercontent.com/guot55/YGBH/main/h/free.json",
+      "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/guot55/YGBH/main/jar/vip.jar",
+      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/guot55/YGBH/main/h/free.json",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -1736,7 +1736,7 @@
       "name": "💡️爱迪影视",
       "type": 3,
       "api": "csp_AppYsV2",
-      "jar": "https://raw.githubusercontent.com/guot55/YGBH/main/jar/vip.jar",
+      "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/guot55/YGBH/main/jar/vip.jar",
       "ext": "https://aidiapp.xyz/xgapp.php/v2/"
     },
     {
@@ -1773,9 +1773,9 @@
       "key": "drpy_js_两个BT",
       "name": "⚽4K视界",
       "type": 3,
-      "api": "https://raw.githubusercontent.com/guot55/YGBH/main/lib/drpy2.min.js",
-      "jar": "https://raw.githubusercontent.com/guot55/YGBH/main/jar/vip.jar",
-      "ext": "https://raw.githubusercontent.com/guot55/YGBH/main/lib/BT.js"
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/guot55/YGBH/main/lib/drpy2.min.js",
+      "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/guot55/YGBH/main/jar/vip.jar",
+      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/guot55/YGBH/main/lib/BT.js"
     },
     {
       "key": "AiNewHuBan",
@@ -1840,7 +1840,7 @@
       "name": "🧲80S影视",
       "type": 3,
       "api": "csp_BLSGod",
-      "jar": "https://raw.githubusercontent.com/xyq254245/xyqonlinerule/main/custom_spider.jar;md5;eed040a6247f375adbff7ec181f8e0d6",
+      "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/xyq254245/xyqonlinerule/main/custom_spider.jar;md5;eed040a6247f375adbff7ec181f8e0d6",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -1881,7 +1881,7 @@
       "name": "🧲电影天堂",
       "type": 3,
       "api": "csp_DyGod",
-      "jar": "https://raw.githubusercontent.com/xyq254245/xyqonlinerule/main/custom_spider.jar;md5;eed040a6247f375adbff7ec181f8e0d6",
+      "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/xyq254245/xyqonlinerule/main/custom_spider.jar;md5;eed040a6247f375adbff7ec181f8e0d6",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -1914,7 +1914,7 @@
       "name": "🧲Mp4电影",
       "type": 3,
       "api": "csp_Mp4Mov",
-      "jar": "https://raw.githubusercontent.com/guot55/YGBH/main/jar/XYQ1.jar",
+      "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/guot55/YGBH/main/jar/XYQ1.jar",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -1923,8 +1923,8 @@
       "key": "央视综艺",
       "name": "🇨🇳分享综艺",
       "type": 3,
-      "api": "https://gh-proxy.org/https://raw.githubusercontent.com/maoystv/6/main/PY/央视综艺.py",
-      "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/maoystv/6/main/分享者0.zip;md5;3c35d19ada4925c45c0c0ea0b1fda9a7",
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/maoystv/6/main/PY/央视综艺.py",
+      "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/maoystv/6/main/分享者0.zip;md5;3c35d19ada4925c45c0c0ea0b1fda9a7",
       "searchable": 1,
       "quickSearch": 1,
       "changeable": 1,
@@ -1935,16 +1935,16 @@
       "key": "一曲肝肠断",
       "name": "🇨🇳分享戏曲",
       "type": 3,
-      "api": "https://gh-proxy.org/https://raw.githubusercontent.com/maoystv/api/refs/heads/main/JS/drpy2.min.js",
-      "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/maoystv/6/main/分享者0.zip;md5;3c35d19ada4925c45c0c0ea0b1fda9a7",
-      "ext": "https://gh-proxy.org/https://raw.githubusercontent.com/maoystv/6/refs/heads/main/JS/分享xq.js"
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/maoystv/api/refs/heads/main/JS/drpy2.min.js",
+      "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/maoystv/6/main/分享者0.zip;md5;3c35d19ada4925c45c0c0ea0b1fda9a7",
+      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/maoystv/6/refs/heads/main/JS/分享xq.js"
     },
     {
       "key": "金牌影视",
       "name": "💥｜金牌｜影视",
       "type": 3,
       "api": "csp_Glod",
-      "jar": "https://raw.githubusercontent.com/chitue/dongliTV/main/jar/dongli-spider.jar",
+      "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/chitue/dongliTV/main/jar/dongli-spider.jar",
       "ext": "https://m.610pkea.com,https://y2s52n7.com,https://m.hkybqufgh.com,https://m.sizhengxt.com,https://m.9zhoukj.com,https://m.sizhengxt.com,https://m.jiabaide.cn",
       "searchable": 1,
       "changeable": 1
@@ -1954,7 +1954,7 @@
       "name": "💥｜山楂 | 影视",
       "type": 3,
       "api": "https://chigua.eu.org/py/山楂影视.py",
-      "jar": "https://raw.githubusercontent.com/chitue/dongliTV/main/jar/dongli-spider.jar",
+      "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/chitue/dongliTV/main/jar/dongli-spider.jar",
       "searchable": 1,
       "quickSearch": 1,
       "changeable": 1,
@@ -1965,7 +1965,7 @@
       "name": "💥｜瓜子 | 影视",
       "type": 3,
       "api": "https://chigua.eu.org/py/瓜子影视.py",
-      "jar": "https://raw.githubusercontent.com/chitue/dongliTV/main/jar/dongli-spider.jar",
+      "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/chitue/dongliTV/main/jar/dongli-spider.jar",
       "searchable": 1,
       "quickSearch": 1,
       "changeable": 1,
@@ -1976,7 +1976,7 @@
       "name": "💥｜热播｜影视",
       "type": 3,
       "api": "csp_AppRJ",
-      "jar": "https://raw.githubusercontent.com/chitue/dongliTV/main/jar/dongli-spider.jar",
+      "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/chitue/dongliTV/main/jar/dongli-spider.jar",
       "ext": {
         "site": [
           "http://v.rbotv.cn"
@@ -1991,7 +1991,7 @@
       "name": "💗｜玩偶｜网盘",
       "type": 3,
       "api": "csp_Wogg",
-      "jar": "https://raw.githubusercontent.com/chitue/dongliTV/main/jar/dongli-spider.jar",
+      "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/chitue/dongliTV/main/jar/dongli-spider.jar",
       "ext": {
         "site": [
           "https://woggpan.888484.xyz/",
@@ -2012,7 +2012,7 @@
       "name": "💗｜木偶｜网盘",
       "type": 3,
       "api": "csp_MacCMS",
-      "jar": "https://raw.githubusercontent.com/chitue/dongliTV/main/jar/dongli-spider.jar",
+      "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/chitue/dongliTV/main/jar/dongli-spider.jar",
       "ext": {
         "site": [
           "https://123.666291.xyz",
@@ -2031,7 +2031,7 @@
       "name": "💗｜蜡笔｜网盘",
       "type": 3,
       "api": "csp_MacCMS",
-      "jar": "https://raw.githubusercontent.com/chitue/dongliTV/main/jar/dongli-spider.jar",
+      "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/chitue/dongliTV/main/jar/dongli-spider.jar",
       "ext": {
         "site": [
           "http://xiaocge.fun",
@@ -2054,7 +2054,7 @@
       "name": "💗｜至臻｜网盘",
       "type": 3,
       "api": "csp_MacCMS",
-      "jar": "https://raw.githubusercontent.com/chitue/dongliTV/main/jar/dongli-spider.jar",
+      "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/chitue/dongliTV/main/jar/dongli-spider.jar",
       "ext": {
         "site": [
           "https://mihdr.top",
@@ -2393,7 +2393,7 @@
       "name": "🧲酷吧电影",
       "type": 3,
       "api": "csp_KubaCL",
-      "jar": "https://raw.githubusercontent.com/guot55/YGBH/main/jar/XYQ1.jar",
+      "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/guot55/YGBH/main/jar/XYQ1.jar",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
@@ -2431,17 +2431,17 @@
     {
       "name": "Guovin IPTV 默认",
       "type": 0,
-      "url": "https://raw.githubusercontent.com/Guovin/iptv-api/gd/output/result.m3u"
+      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/Guovin/iptv-api/gd/output/result.m3u"
     },
     {
       "name": "Guovin IPTV IPv4",
       "type": 0,
-      "url": "https://raw.githubusercontent.com/Guovin/iptv-api/gd/output/ipv4/result.m3u"
+      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/Guovin/iptv-api/gd/output/ipv4/result.m3u"
     },
     {
       "name": "myIPTV IPv4",
       "type": 0,
-      "url": "https://raw.githubusercontent.com/suxuang/myIPTV/refs/heads/main/ipv4.m3u"
+      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/suxuang/myIPTV/refs/heads/main/ipv4.m3u"
     },
     {
       "name": "FreeTV",

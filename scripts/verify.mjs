@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// 复验：下载并解析 tvbox-lite.json 的多仓条目、tvbox-common.json 的 JAR / 解析 / 直播。
+// 复验：下载并解析 tvbox-lite.json 的多仓条目、tvbox.json 的 JAR / 解析 / 直播。
 // 用法：node scripts/verify.mjs
 import fs from 'node:fs';
 import path from 'node:path';
@@ -116,17 +116,12 @@ async function pool(items, limit, fn) {
   return out;
 }
 
-const RAW_BASE = 'https://raw.githubusercontent.com/GGBoomAI/video-sources/main/';
-const commonLocal = path.join(root, 'tvbox-common.json');
+const configLocal = path.join(root, 'tvbox.json');
 const lite = JSON.parse(fs.readFileSync(path.join(root, 'tvbox-lite.json'), 'utf8'));
-const common = JSON.parse(fs.readFileSync(commonLocal, 'utf8'));
+const config = JSON.parse(fs.readFileSync(configLocal, 'utf8'));
 
 console.log('== 多仓条目（tvbox-lite.json, ' + lite.urls.length + ' 项） ==');
 const repoRes = await pool(lite.urls, 6, async (e, idx) => {
-  if (e.url === RAW_BASE + 'tvbox-common.json') {
-    const o = common;
-    return { name: e.name, url: e.url, ok: true, sites: o.sites.length, t1: 0, t3: o.sites.filter(s => s.type === 3).length, lives: o.lives?.length || 0, local: true };
-  }
   const f = path.join(tmp, 'repo_' + idx + '.json');
   const d = await download(e.url, f, ['-A', UA, '--max-time', '25'], 35000);
   if (!d.ok) return { name: e.name, url: e.url, ok: false, code: d.code, err: d.err };
@@ -142,7 +137,11 @@ for (const r of repoRes) {
 }
 
 console.log('\n== 自建单仓 sites（JAR 可下载 + MD5 + 类名） ==');
-for (const s of common.sites) {
+for (const s of config.sites) {
+  if (s.type !== 3 || !s.jar) {
+    console.log(`  SKIP type=${s.type ?? '-'}  ${s.name}`);
+    continue;
+  }
   const [jarUrl, , md5] = String(s.jar).split(';');
   const ext = jarUrl.split('?')[0].split('.').pop().slice(0, 4);
   const f = path.join(tmp, 'jar_' + s.key + '.' + ext);
@@ -159,16 +158,16 @@ for (const s of common.sites) {
   console.log(`  ${d.ok && md5ok !== false && cls !== false ? 'OK ' : 'BAD'} code=${d.code} size=${d.size} md5=${md5ok} class=${cls}  ${s.name}`);
 }
 
-console.log('\n== tvbox-common.json parses（' + common.parses.length + ' 条） ==');
-const parseRes = await pool(common.parses, 4, async (p) => {
+console.log('\n== tvbox.json parses（' + config.parses.length + ' 条） ==');
+const parseRes = await pool(config.parses, 4, async (p) => {
   const f = path.join(tmp, 'parse_' + Math.random().toString(16).slice(2) + '.html');
   const d = await download(p.url + 'https%3A%2F%2Fwww.iqiyi.com%2F', f, ['-A', UA, '--max-time', '20'], 30000);
   return { ...p, ...d };
 });
 for (const p of parseRes) console.log(`  ${p.ok ? 'OK ' : 'BAD'} code=${p.code} size=${p.size}  ${p.name} ${p.url}`);
 
-console.log('\n== tvbox-common.json lives（' + common.lives.length + ' 组） ==');
-const liveRes = await pool(common.lives, 4, async (l, idx) => {
+console.log('\n== tvbox.json lives（' + config.lives.length + ' 组） ==');
+const liveRes = await pool(config.lives, 4, async (l, idx) => {
   const f = path.join(tmp, 'live_' + idx + '.txt');
   const d = await download(l.url, f, ['-A', UA, '--max-time', '25'], 40000);
   if (!d.ok) return { ...l, ok: false, code: d.code };
@@ -188,5 +187,5 @@ for (const [i, l] of liveRes.entries()) {
 }
 const repoOk = repoRes.filter(r => r.ok).length;
 const liveStreamOk = streamRes.filter(s => s.ok).length;
-console.log(`\n汇总：多仓 ${repoOk}/${repoRes.length} 可解析；直播清单 ${liveRes.filter(l => l.ok).length}/${liveRes.length} 有频道；抽查直播流 ${liveStreamOk}/${streamRes.length} 可达；4K 三条 JAR 逐一检查见上。`);
+console.log(`\n汇总：多仓 ${repoOk}/${repoRes.length} 可解析；直播清单 ${liveRes.filter(l => l.ok).length}/${liveRes.length} 有频道；抽查直播流 ${liveStreamOk}/${streamRes.length} 可达；type=3 JAR 检查见上。`);
 fs.rmSync(tmp, { recursive: true, force: true });

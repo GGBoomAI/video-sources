@@ -1,0 +1,18 @@
+TVBox 本地多仓包（tvlocal）
+===========================
+
+一、安装位置
+把整个 tvlocal 文件夹放到电视内部存储的：
+/sdcard/TVBox/tvlocal/
+即最终路径： /sdcard/TVBox/tvlocal/api.json
+
+二、TVBox 配置地址（两种写法任选其一）
+clan://localhost/TVBox/tvlocal/api.json
+file:///storage/emulated/0/TVBox/tvlocal/api.json
+
+三、说明
+- 入口 api.json 与 tvbox-lite.json 一致，是多仓线路列表。
+- 多仓只保存线路入口，不需要本地 jar 和直播源文件。
+- 各线路的站点、jar、直播等资源由对应远程配置提供，使用时需要联网。
+- 如果要把多仓入口放到自己的服务器，上传 tvlocal 文件夹后，配置地址填：
+  https://你的域名/tvlocal/api.json
