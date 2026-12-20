@@ -1,6 +1,6 @@
 # 有效源清单
 
-更新时间：2026-12-20 06:40:59 UTC
+更新时间：2026-12-20 10:49:56 UTC
 
 ## 直播源
 
@@ -18,17 +18,13 @@
 | --- | --- | --- |
 | 🍚 饭太硬 | http://www.xn--sss604efuw.net/tv | active |
 | 🐱 肥猫 | http://xn--z7x900a.net/ | active |
-| 🐟 摸鱼儿 | http://xn--ihqu10cn4c.xn--v4q818bf34b.top/ | active |
 | 🐣 王小二放牛娃 | http://tvbox.xn--4kq62z5rby2qupq9ub.top/ | active |
 | 🐣 王小二放牛娃新接口 | https://9280.kstore.vip/newwex.json | active |
 | 👑 哈基米 | https://17264.kstore.space/%E5%93%88%E5%9F%BA%E7%B1%B3.png | active |
 | 🌸 动漫城 | https://www.yingm.cc/dm/dm.json | active |
 | 🧭 俊佬 | http://home.jundie.top:81/top98.json | active |
-| 🧭 道长 | https://cdn.gitmirror.com/bb/xduo/libs/master/index.json | active |
 | 🌬 南风 | https://gh-proxy.com/https://raw.githubusercontent.com/yoursmile66/TVBox/main/XC.json | active |
 | 🥬 菜妮丝 | https://tv.xn--yhqu5zs87a.top/ | active |
-| 🟥 HG影视 | https://api.hgyx.vip/hgyx.json | active |
-| 🧩 dxawi | https://gh-proxy.com/https://dxawi.github.io/0/0.json | active |
 | 📦 小盒子 | http://xhztv.top/xhz | active |
 | 📦 小盒子4K | http://xhztv.top/4k.json | active |
 | 🌿 香雅情 | https://gh-proxy.com/https://raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQTVBox.json | active |
@@ -43,8 +39,6 @@
 | 🍎 苹果CMS资源站 | https://pastebin.com/raw/gtbKvnE1 | active |
 | 🌟 星光影库 | https://xkykmovie.com/api/tvbox/config | active |
 | 🌐 游魂多仓 | https://www.iyouhun.com/tv/dc | active |
-| 🌐 游魂多仓（备） | https://www.iyouhun.com/tv/yh | active |
-| 🧰 潇洒单仓 | https://9877.kstore.space/AnotherDS/api.json | active |
 | 📦 小盒子多仓 | http://xhztv.top/dc/ | active |
 | 📦 小盒子多仓（备） | http://xhztv.top/DC.txt | active |
 | 🕰 拾光多仓 | http://xmbjm.fh4u.org/dc.txt | active |
